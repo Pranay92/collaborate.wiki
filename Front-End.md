@@ -1,4 +1,4 @@
-### This page will cover all the technologies we will using for the front end.
+### All the technologies and related info for the front end.
 
 1. Framework- AngularJS
 2. UI - Angular UI / Material Design
