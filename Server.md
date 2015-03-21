@@ -4,4 +4,4 @@
 
 1. FrameWork - Hapi.js
 2. Database - MongoDB
-3. Authorization - 
+3. Authorization - Session/Redis
