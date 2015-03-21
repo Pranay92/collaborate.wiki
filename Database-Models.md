@@ -8,42 +8,51 @@ The database has following models:
     first : string, 
     last : string
   },
-  email : string,
-  created : timestamp,
-  _id : ObjectId() 
+  emails : [{
+     address : email_id,
+     primary : boolean
+  }],
+  dob : {
+     year : YYYY,
+     month : MM,
+     date : DD
+  },
+  groups : [],
+  password : encrypted_string,
+  username : primary_email 
 }
 ````
 **Personal Message**  
 
 ````
-{
-  _id : ObjectId(), 
-  from : ObjectId(),
-  to : ObjectId(),
-  content : string,
-  created : timestamp
+{ 
+  from : _id,
+  to : _id,
+  content : String,
+  created : timeStamp, (created on the front-end)
 } 
 ````
 
 **Group** 
 
 ````
-{
-  _id : ObjectId(), 
-  members : Array, 
-  admin : ObjectId(),
-  about : string,
-  created : timestamp
+{ 
+  admin : [_id],
+  users : [], 
+  creator: _id,
+  name : String,
+  about : String,
+  created : timeStamp
 }
 ````
 
 **Group Message** 
 
 ````
-{
-  _id : ObjectId(), 
-  from : ObjectId(),
-  content : string,
-  created : timestamp 
+{ 
+  from : _id,
+  content : String,
+  created : timeStamp,
+  group : _id 
 }
 ````
