@@ -1,4 +1,4 @@
-### This page contains information about the server architecture and all the technologies used.
+### Technologies and the server architecture.
 
 ** Technologies **
 
