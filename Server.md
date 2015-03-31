@@ -1,6 +1,6 @@
 ### Technologies and the server architecture.
 
-** Technologies **
+**Technologies**
 
 1. FrameWork - Hapi.js
 2. Database - MongoDB(Mongoose)
