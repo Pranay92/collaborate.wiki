@@ -37,12 +37,14 @@ The database has following models:
 
 ````
 { 
-  admin : [_id],
+  admins : [_id],
   users : [], 
+  private : Boolean,
   creator: _id,
   name : String,
   about : String,
-  created : timeStamp
+  created : timeStamp,
+  updated : timeStamp
 }
 ````
 
