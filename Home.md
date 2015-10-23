@@ -1,1 +1,1 @@
-Welcome to the lets-chat wiki!
+Welcome to the collaborate wiki!
