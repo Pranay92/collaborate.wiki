@@ -1,4 +1,4 @@
-You'll need to have the following variables:
+You'll need to have the following variables. Save it in a file named '.env' in the project's root
 
 ````
 MONGO_HOSTNAME=127.0.0.1
